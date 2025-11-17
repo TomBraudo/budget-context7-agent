@@ -1,0 +1,242 @@
+{
+  "info": {
+    "name": "Budget Context7 Agent API",
+    "description": "Library recommendation agent that helps developers find the best libraries for their projects",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8001/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["health"]
+        },
+        "description": "Check if the Budget Context7 Agent is healthy and running"
+      },
+      "response": []
+    },
+    {
+      "name": "Service Info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8001/",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": [""]
+        },
+        "description": "Get service information and version"
+      },
+      "response": []
+    },
+    {
+      "name": "Recommend - REST API",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"I need to build a REST API with authentication\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get library recommendations for building REST APIs"
+      },
+      "response": []
+    },
+    {
+      "name": "Recommend - Web Scraping",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"I need to scrape data from websites\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get library recommendations for web scraping"
+      },
+      "response": []
+    },
+    {
+      "name": "Recommend - Real-time Chat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"build a real-time chat application in JavaScript\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get library recommendations for real-time chat applications"
+      },
+      "response": []
+    },
+    {
+      "name": "Recommend - Machine Learning",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"train neural networks for image classification\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get library recommendations for machine learning"
+      },
+      "response": []
+    },
+    {
+      "name": "Recommend - Data Visualization",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"visualize time series data\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get library recommendations for data visualization"
+      },
+      "response": []
+    },
+    {
+      "name": "Syntax - For Loop",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"how do I write a for loop in Python\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get syntax help for basic programming concepts (fast path, no Research Agent)"
+      },
+      "response": []
+    },
+    {
+      "name": "Syntax - List Comprehension",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"what's the syntax for list comprehension in Python\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get syntax help for list comprehensions"
+      },
+      "response": []
+    },
+    {
+      "name": "Syntax - Read File JavaScript",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"how to read a file in JavaScript\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8001/recommend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8001",
+          "path": ["recommend"]
+        },
+        "description": "Get syntax help for file operations in JavaScript"
+      },
+      "response": []
+    }
+  ]
+}
+
